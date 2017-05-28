@@ -1,0 +1,24 @@
+# Notes
+For now this wiki will be general notes and ideas.  Structure will come later as needed!
+
+## Main UI structure
+I would like the structure/UI of the program to follow in some sense the data life cycle.  In other words, the data should take center stage somehow with best practices built in.  One idea:  should tabs follow the [R for Data Science](http://r4ds.had.co.nz/introduction.html#what-you-will-learn) life cycle?
+![Data Life Cycle](http://r4ds.had.co.nz/diagrams/data-science.png)
+
+Would it be possible to have a D3 graph layout that represents intermediate steps of data pipes that correspond to dplyr verbs?  Could be cool to be able to, at any time, view and analyze intermediate steps (even though the whole point of pipes is to NOT need to store intermediate steps).  Great for education, I think, though.
+
+## R-Commander 2.0
+Right now, Radiant uses its own functions for visualize.  It would be great for BioRadiant to be able to show base R or other package formats for data munging and visualization (e.g. dplyr, tidyr, ggplot2, lattics, etc.)
+
+## Data tab
+Right now, I'm thinking of a main Data tab that contains the following sub-tabs:
+* Info:  This would contain a rendered Markdown that includes a description, variables in the data (w/ description), and citation/URL.  Essentially, human-readable metadata that can also include setup for a problem space.
+* Summary:  Some automatic summary information on the data (see [skimr](https://github.com/ropenscilabs/skimr) package)
+* View:  Data table view, with filtering.  Would be great to be able to apply filter and select operations here.
+
+## Applications
+* Handle NetLogo output from BehaviorSpace simulations.  For example, parse header of NetLogo output into Info area of data.
+* Integrate Whitlock & Schluter data and examples.  
+* Have simple spatial plotting capability using Leaflet for summer workshop.  Important application for BIRDD.
+* Kam student Bioinformatics example.
+
