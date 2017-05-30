@@ -5,3 +5,4 @@
 - [Tidyverse](http://tidyverse.org/)
 - [htmlwidgets for R](http://www.htmlwidgets.org/)
 - [AdminLTE bootstrap](https://adminlte.io/themes/AdminLTE/index2.html)
+- [Which Shiny hammer to use?](https://stackoverflow.com/questions/37992147/r-shiny-which-hammer-straight-shiny-flexdashboard-or-shinydashboard)
