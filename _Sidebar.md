@@ -8,3 +8,4 @@
 - [Which Shiny hammer to use?](https://stackoverflow.com/questions/37992147/r-shiny-which-hammer-straight-shiny-flexdashboard-or-shinydashboard)
 - [jQuery UI for Shiny](https://github.com/Yang-Tang/shinyjqui)
 - [Deducer (R GUI)](http://www.deducer.org/pmwiki/index.php?n=Main.DeducerManual)
+- [Crosstalk (Linking plots)](https://rstudio.github.io/crosstalk/)
