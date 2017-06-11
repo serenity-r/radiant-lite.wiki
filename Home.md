@@ -21,4 +21,4 @@ Right now, I'm thinking of a main Data tab that contains the following sub-tabs:
 * Integrate Whitlock & Schluter data and examples.  
 * Have simple spatial plotting capability using Leaflet for summer workshop.  Important application for BIRDD.
 * Kam student Bioinformatics example.
-
+* Interactive documents that can show student interactive results (e.g. students inputing their own calculations on samples, class polls, etc.)
