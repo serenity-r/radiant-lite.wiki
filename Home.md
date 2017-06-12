@@ -17,7 +17,15 @@ Right now, I'm thinking of a main Data tab that contains the following sub-tabs:
 * View:  Data table view, with filtering.  Would be great to be able to apply filter and select operations here.
 
 ## Applications
-* Handle NetLogo output from BehaviorSpace simulations.  For example, parse header of NetLogo output into Info area of data.
+
+### NetLogo integration
+
+Handle NetLogo output from BehaviorSpace simulations.  For example, parse header of NetLogo output into Info area of data.
+* [RNetlogo](http://rnetlogo.r-forge.r-project.org/)
+ * [Article](https://www.jstatsoft.org/article/view/v058i02)
+
+### Other
+
 * Integrate Whitlock & Schluter data and examples.  
 * Have simple spatial plotting capability using Leaflet for summer workshop.  Important application for BIRDD.
 * Kam student Bioinformatics example.
