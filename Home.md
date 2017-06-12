@@ -21,8 +21,9 @@ Right now, I'm thinking of a main Data tab that contains the following sub-tabs:
 ### NetLogo integration
 
 Handle NetLogo output from BehaviorSpace simulations.  For example, parse header of NetLogo output into Info area of data.
-* [RNetlogo](http://rnetlogo.r-forge.r-project.org/)
- * [Article](https://www.jstatsoft.org/article/view/v058i02)
+* [RNetLogo](http://rnetlogo.r-forge.r-project.org/)
+  * [Article](https://www.jstatsoft.org/article/view/v058i02)
+* [NetLogo-R-Extension](http://r-ext.sourceforge.net/)
 
 ### Other
 
