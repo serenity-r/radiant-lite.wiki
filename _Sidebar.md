@@ -9,3 +9,4 @@
 - [jQuery UI for Shiny](https://github.com/Yang-Tang/shinyjqui)
 - [Deducer (R GUI)](http://www.deducer.org/pmwiki/index.php?n=Main.DeducerManual)
 - [Crosstalk (Linking plots)](https://rstudio.github.io/crosstalk/)
+- [Style your apps with CSS](https://shiny.rstudio.com/articles/css.html)
