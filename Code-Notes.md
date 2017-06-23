@@ -36,7 +36,7 @@ serenity.versions
 This conversation in [jcheng5/shiny-resume](https://github.com/jcheng5/shiny-resume) helps to explain the difference between Serenity state sharing and bookmarking in Shiny:  https://github.com/jcheng5/shiny-resume/pull/1
 
 ### Shiny Bookmarking
-* [Introducing bookmarkable state for shiny – RStudio](https://www.rstudio.com/resources/webinars/introducing-bookmarkable-state-for-shiny/)
-* [Shiny - Bookmarking state](https://shiny.rstudio.com/articles/bookmarking-state.html)
-* [Shiny - Bookmarking and modules](https://shiny.rstudio.com/articles/bookmarking-modules.html)
-* [Advanced bookmarking](https://shiny.rstudio.com/articles/advanced-bookmarking.html)
+* [Introducing bookmarkable state for shiny – RStudio](https://www.rstudio.com/resources/webinars/introducing-bookmarkable-state-for-shiny/) [Video]
+* [Shiny - Bookmarking state](https://shiny.rstudio.com/articles/bookmarking-state.html) [Article]
+* [Shiny - Bookmarking and modules](https://shiny.rstudio.com/articles/bookmarking-modules.html) [Article]
+* [Advanced bookmarking](https://shiny.rstudio.com/articles/advanced-bookmarking.html) [Article]
