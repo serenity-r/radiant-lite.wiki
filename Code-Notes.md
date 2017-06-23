@@ -7,7 +7,7 @@ Global options for Serenity are stored in the global R `options()`.  These are n
 
 To get the names only:
 
-    cat(names(ops)[grep("serenity", names(ops))], sep="\n")
+    cat(grep("serenity", names(ops), value = TRUE), sep="\n")
 
 This gives
 
