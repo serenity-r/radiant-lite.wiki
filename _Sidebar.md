@@ -1,6 +1,8 @@
 # Useful Links
 - [R Packages](http://r-pkgs.had.co.nz/)
 - [R Shiny](https://shiny.rstudio.com/)
+  - [R Shiny Reference](https://shiny.rstudio.com/reference/shiny/latest/)
+  - [R Shiny Modules](https://shiny.rstudio.com/articles/modules.html)
 - [R for Data Science](http://r4ds.had.co.nz/)
 - [Advanced R](http://adv-r.had.co.nz/)
 - [Tidyverse](http://tidyverse.org/)
