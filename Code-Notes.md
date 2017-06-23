@@ -1,6 +1,9 @@
-__TOC__
+## TOC
+* [Global Options](#global-options)
+* [Serenity State](#serenity-state)
+  * [Shiny Bookmarking](#shiny-bookmarking)
 
-## Global options
+## Global Options
 
 Global options for Serenity are stored in the global R `options()`.  These are not involved in determining the state of Serenity.  Those variables that are involved in determining state are stored in `r_state`.  To see all serenity options, use the following code:
 
