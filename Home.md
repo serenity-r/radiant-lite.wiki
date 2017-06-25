@@ -8,7 +8,7 @@ I would like the structure/UI of the program to follow in some sense the data li
 Would it be possible to have a D3 graph layout that represents intermediate steps of data pipes that correspond to dplyr verbs?  Could be cool to be able to, at any time, view and analyze intermediate steps (even though the whole point of pipes is to NOT need to store intermediate steps).  Great for education, I think, though.
 
 ### The Concord Consortium
-Great community of educators creating apps for mainly K-12.  Of particular relevance is CODAP.
+Great community of educators creating apps for mainly K-12 [[link](https://concord.org/)].  Of particular relevance is [CODAP](https://concord.org/projects/codap).  Check out their [invitation to participate in the community](https://concord.org/projects/codap#cc1), which includes info on software development.
 
 [Embedding a simulation](https://concord.org/publications/newsletter/2015-spring/embedding-simulation-codap)
 
