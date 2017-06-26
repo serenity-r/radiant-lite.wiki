@@ -26,7 +26,7 @@ Right now, I'm thinking of a main Data tab that contains the following sub-tabs:
 #### group_by
 [DataTables (JavaScript only right now?)](https://datatables.net/extensions/rowgroup/)
 CODAP has an interesting way of visualizing this:
-![CODAP group_by viz](http://i.imgur.com/zjjJwfD.gifv)
+![CODAP](http://i.imgur.com/zjjJwfD.gif)
 
 ## Possible issues for future
 
