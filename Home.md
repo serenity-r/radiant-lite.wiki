@@ -21,6 +21,10 @@ Right now, I'm thinking of a main Data tab that contains the following sub-tabs:
 * Summary:  Some automatic summary information on the data (see [skimr](https://github.com/ropenscilabs/skimr) package).  **Tangent**:  Check out all the awesome packages from [rOpenSci Unconf 2017](http://unconf17.ropensci.org/): https://ropenscilabs.github.io/runconf17-projects/
 * View:  Data table view, with filtering.  Would be great to be able to apply filter and select operations here.
 
+## Possible issues for future
+
+[Plot zooming woes](https://github.com/rstudio/shiny/issues/781)
+
 ## Applications
 
 ### NetLogo integration
