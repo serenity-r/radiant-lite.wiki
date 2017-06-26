@@ -15,11 +15,18 @@ Great community of educators creating apps for mainly K-12 [[link](https://conco
 ## R-Commander 2.0
 Right now, Radiant uses its own functions for visualize.  It would be great for BioRadiant to be able to show base R or other package formats for data munging and visualization (e.g. dplyr, tidyr, ggplot2, lattics, etc.)
 
-## Data tab
+## Data
 Right now, I'm thinking of a main Data tab that contains the following sub-tabs:
 * Info:  This would contain a rendered Markdown that includes a description, variables in the data (w/ description), and citation/URL.  Essentially, human-readable metadata that can also include setup for a problem space.
 * Summary:  Some automatic summary information on the data (see [skimr](https://github.com/ropenscilabs/skimr) package).  **Tangent**:  Check out all the awesome packages from [rOpenSci Unconf 2017](http://unconf17.ropensci.org/): https://ropenscilabs.github.io/runconf17-projects/
 * View:  Data table view, with filtering.  Would be great to be able to apply filter and select operations here.
+
+### How to visualize the Grammar of Data Manipulation (dplyr)
+
+#### group_by
+[DataTables (JavaScript only right now?)](https://datatables.net/extensions/rowgroup/)
+CODAP has an interesting way of visualizing this:
+
 
 ## Possible issues for future
 
