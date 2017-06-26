@@ -27,7 +27,7 @@ Right now, I'm thinking of a main Data tab that contains the following sub-tabs:
 [DataTables (JavaScript only right now?)](https://datatables.net/extensions/rowgroup/)
 
 CODAP has an interesting way of visualizing this:
-![CODAP](https://github.com/serenity-r/docs/blob/gh-pages/images/CODAP_groupby.gif)
+![CODAP](https://github.com/serenity-r/docs/blob/gh-pages/images/CODAP_groupby.gif) 
 
 ## Possible issues for future
 
