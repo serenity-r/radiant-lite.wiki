@@ -14,3 +14,4 @@
 - [Crosstalk (Linking plots)](https://rstudio.github.io/crosstalk/)
 - [Style your apps with CSS](https://shiny.rstudio.com/articles/css.html)
 - [Reactive discussion](https://github.com/rstudio/shiny/issues/1496)
+- [Shiny in RMarkdown in Shiny](https://github.com/vnijs/shiny-site)
