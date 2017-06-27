@@ -29,6 +29,16 @@ Right now, I'm thinking of a main Data tab that contains the following sub-tabs:
 CODAP has an interesting way of visualizing this:
 ![CODAP](https://github.com/serenity-r/docs/blob/gh-pages/images/CODAP_groupby.gif) 
 
+### Cool Data Vizualization sites
+
+[Show Me Shiny](https://www.showmeshiny.com/r-graph-catalog/)
+* easyplot
+* ggplot2 live
+* [R Graph Catalog](http://shinyapps.stat.ubc.ca/r-graph-catalog/)
+* GGPLOT2 THEME BUILDER
+* Visualizing GGPLOT2
+* ggplot my data
+
 ## Possible issues for future
 
 [Plot zooming woes](https://github.com/rstudio/shiny/issues/781)
