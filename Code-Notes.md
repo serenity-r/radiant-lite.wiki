@@ -43,6 +43,7 @@ This conversation in [jcheng5/shiny-resume](https://github.com/jcheng5/shiny-res
 
 ## File IO
 
+Plan:  For loading, create wrapper by replacing `fileInput` with `serenityFileInput`.  This function would call `fileInput` if `storage_location` is `client`, and `shinyFilesButton` if `storage_location` is `server`.  For saving, possibly create wrapper for `downloadLink` and `downloadButton` for UI.  What about `downloadHandler` for server????  <shrug>  Let's do load first...
 
 | Client [fileInput()] | Server [shinyFilesExample()] |
 | ----------- | ------------------- |
