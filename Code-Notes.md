@@ -40,3 +40,12 @@ This conversation in [jcheng5/shiny-resume](https://github.com/jcheng5/shiny-res
 * [Shiny - Bookmarking state](https://shiny.rstudio.com/articles/bookmarking-state.html) [Article]
 * [Shiny - Bookmarking and modules](https://shiny.rstudio.com/articles/bookmarking-modules.html) [Article]
 * [Advanced bookmarking](https://shiny.rstudio.com/articles/advanced-bookmarking.html) [Article]
+
+## File IO
+
+
+| Client [fileInput()] | Server [shinyFilesExample()] |
+| ----------- | ------------------- |
+| inputId     | id |
+| label       | label | 
+| multiple    | multiple |
