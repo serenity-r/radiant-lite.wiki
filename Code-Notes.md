@@ -1,5 +1,7 @@
 ## TOC
 * [Global Options](#global-options)
+* [File I/O](#file-io)
+* [Debugging](#debugging)
 * [Serenity State](#serenity-state)
   * [Shiny Bookmarking](#shiny-bookmarking)
 
@@ -58,6 +60,10 @@ leads to in `/inst/app/tools/data/manage.R`
 ```
 loadUserData <- function(...load...readRDS...feather::feather...loadcsv...)
 ```
+
+## Debugging
+
+To get a [Reactive Log](https://shiny.rstudio.com/reference/shiny/latest/showReactLog.html), launch Serenity and go to R -> Code.  Execute `showReactLog()`, and a new tab will display a timeline of reactives.
 
 ## Serenity State 
 
