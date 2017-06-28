@@ -33,6 +33,8 @@ serenity.versions
 
 ## File I/O
 
+**Issue**:  Attempting to use `shinyFiles` package for access to server files.  However, UI for the data upload is managed using a `renderUI` command on the server, which is known to cause problems with `shinyFiles`:  https://github.com/thomasp85/shinyFiles/issues/25.  
+
 In `/inst/app/tools/data/manage_ui.R`:
 
 ```
