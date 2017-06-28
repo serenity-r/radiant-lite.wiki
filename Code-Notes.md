@@ -31,6 +31,32 @@ serenity.url.patterns
 serenity.versions
 ```
 
+## File I/O
+
+In `/inst/app/tools/data/manage_ui.R`:
+
+```
+output$ui_Manage <- renderUI(... uiOutput('ui_fileUpload') ...)
+```
+
+leads to
+
+```
+output$ui_fileUpload <- renderUI(... fileInput('uploadfile', ...) ...)
+```
+
+leads to
+
+```
+observeEvent(input$uploadfile, {... loadUserData(...) ...}
+```
+
+leads to in `/inst/app/tools/data/manage.R`
+
+```
+loadUserData <- function(...load...readRDS...feather::feather...loadcsv...)
+```
+
 ## Serenity State 
 
 This conversation in [jcheng5/shiny-resume](https://github.com/jcheng5/shiny-resume) helps to explain the difference between Serenity state sharing and bookmarking in Shiny:  https://github.com/jcheng5/shiny-resume/pull/1
