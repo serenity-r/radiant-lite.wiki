@@ -11,6 +11,8 @@ Would it be possible to have a D3 graph layout that represents intermediate step
 
 Implementing [gridstack.js](https://github.com/serenity-r/gridstackr) in R.  This is a lightweight layout engine for resizable dashboard layouts.  It DOES NOT include any [configurable handlers](https://github.com/troolee/gridstack.js/issues/108), except for resize - e.g. buttons such as close or move would be nice.  Move is important, as right now the entire element is clickable for moving.  This makes the element non-interactive if it contains code for an interactive plot.  Thus, implementing a move button would be a nice fix for this, i.e. you can only click-and-drag the element when cursor is over this icon.
 
+I would like this to look as close as possible to the default flexdashboard look.  Borrow some of the CSS??
+
 ### The Concord Consortium
 Great community of educators creating apps for mainly K-12 [[link](https://concord.org/)].  Of particular relevance is [CODAP](https://concord.org/projects/codap).  Check out their [invitation to participate in the community](https://concord.org/projects/codap#cc1), which includes info on software development.
 
