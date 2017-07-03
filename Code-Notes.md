@@ -4,6 +4,7 @@
 * [Debugging](#debugging)
 * [Serenity State](#serenity-state)
   * [Shiny Bookmarking](#shiny-bookmarking)
+* [Javascript and R](#javascript-and-r)
 
 ## Global Options
 
@@ -84,3 +85,8 @@ Plan:  For loading, create wrapper by replacing `fileInput` with `serenityFileIn
 | inputId     | id |
 | label       | label | 
 | multiple    | multiple |
+
+## Javascript and R
+
+* [js: Tools for Working with JavaScript in R](https://cran.r-project.org/web/packages/js/index.html)
+* [V8: Embedded JavaScript Engine for R](https://cran.r-project.org/web/packages/V8/index.html)
