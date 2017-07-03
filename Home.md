@@ -7,6 +7,10 @@ I would like the structure/UI of the program to follow in some sense the data li
 
 Would it be possible to have a D3 graph layout that represents intermediate steps of data pipes that correspond to dplyr verbs?  Could be cool to be able to, at any time, view and analyze intermediate steps (even though the whole point of pipes is to NOT need to store intermediate steps).  Great for education, I think, though.
 
+### Dashboard layout
+
+Implementing [gridstack.js](https://github.com/serenity-r/gridstackr) in R.  This is a lightweight layout engine for resizable dashboard layouts.  It DOES NOT include any [configurable handlers](https://github.com/troolee/gridstack.js/issues/108), except for resize - e.g. buttons such as close or move would be nice.  Move is important, as right now the entire element is clickable for moving.  This makes the element non-interactive if it contains code for an interactive plot.  Thus, implementing a move button would be a nice fix for this, i.e. you can only click-and-drag the element when cursor is over this icon.
+
 ### The Concord Consortium
 Great community of educators creating apps for mainly K-12 [[link](https://concord.org/)].  Of particular relevance is [CODAP](https://concord.org/projects/codap).  Check out their [invitation to participate in the community](https://concord.org/projects/codap#cc1), which includes info on software development.
 
