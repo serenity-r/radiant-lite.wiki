@@ -5,6 +5,7 @@
 * [Serenity State](#serenity-state)
   * [Shiny Bookmarking](#shiny-bookmarking)
 * [Javascript and R](#javascript-and-r)
+* [Icons](#icons)
 
 ## Global Options
 
@@ -90,3 +91,13 @@ Plan:  For loading, create wrapper by replacing `fileInput` with `serenityFileIn
 
 * [js: Tools for Working with JavaScript in R](https://cran.r-project.org/web/packages/js/index.html)
 * [V8: Embedded JavaScript Engine for R](https://cran.r-project.org/web/packages/V8/index.html)
+
+## Icons
+
+* Currently using base64 encoded icons
+  * [Encoder that works](http://www.mobilefish.com/services/base64/base64.php)
+* Important links:
+  * [SVG vs fonts](https://css-tricks.com/icon-fonts-vs-svg/)
+  * [Font awesome in SVG](https://github.com/ivanvotti/font-awesome-svg)
+  * [Optimizing SVG: Part 1](https://css-tricks.com/probably-dont-base64-svg/)
+  * [Optimizing SVG: Part 2](https://codepen.io/tigt/post/optimizing-svgs-in-data-uris)
