@@ -4,6 +4,7 @@
   - [R Shiny Reference](https://shiny.rstudio.com/reference/shiny/latest/)
   - [R Shiny Modules](https://shiny.rstudio.com/articles/modules.html)
   - [Reactivity: An Overview](https://shiny.rstudio.com/articles/reactivity-overview.html)
+  - [Dynamic UI](https://shiny.rstudio.com/articles/dynamic-ui.html)
   - [Debugging in Shiny](https://shiny.rstudio.com/articles/debugging.html)
   - [Session clientData](http://shiny.rstudio.com/articles/client-data.html)
 - [R for Data Science](http://r4ds.had.co.nz/)
