@@ -7,6 +7,7 @@
   - [Dynamic UI](https://shiny.rstudio.com/articles/dynamic-ui.html)
   - [Debugging in Shiny](https://shiny.rstudio.com/articles/debugging.html)
   - [Session clientData](http://shiny.rstudio.com/articles/client-data.html)
+  - [Useful packages for Shiny Dev](http://enhancedatascience.com/2017/07/10/the-packages-you-need-for-your-r-shiny-application/)
 - [R for Data Science](http://r4ds.had.co.nz/)
 - [Advanced R](http://adv-r.had.co.nz/)
 - [Tidyverse](http://tidyverse.org/)
