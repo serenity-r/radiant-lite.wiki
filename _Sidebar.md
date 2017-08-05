@@ -22,3 +22,4 @@
 - [Reactive discussion](https://github.com/rstudio/shiny/issues/1496)
 - [Shiny in RMarkdown in Shiny](https://github.com/vnijs/shiny-site)
 - [Profiling Apps](https://blog.rstudio.org/2016/05/23/profiling-with-rstudio-and-profvis/)
+- [PhosphorJS: Web app helper scripts](http://phosphorjs.github.io/)
