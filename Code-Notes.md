@@ -1,3 +1,9 @@
+## Code Organization
+
+* Code in `R/` is exported.  Code in `inst/app` is internal.
+* The `R/aaa.R` file contains _most_ `@import` and `@importFrom` roxygen commands.
+* The package `serenity.data` contains _most_ of the code for base Serenity.  
+
 ## TOC
 * [Global Options](#global-options)
 * [File I/O](#file-io)
